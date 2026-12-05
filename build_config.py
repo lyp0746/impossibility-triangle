@@ -19,10 +19,9 @@ BACK = [
     ('结语\u3000从寻求大一统到自觉管理权衡', 'back_epilogue.html', 'epilogue'),
     ('本系列（九本书）', 'back_popular_guide.html', 'popguide'),
     ('附录 A\u3000形式化与证明', 'appendix_a.html', 'apxA'),
-    ('附录 B\u3000可证伪登记簿', 'appendix_b.html', 'apxB'),
-    ('附录 C\u3000工具与清单', 'appendix_c.html', 'apxC'),
-    ('附录 D\u3000失败记录、案例与探针', 'appendix_d.html', 'apxD'),
-    ('附录 E\u3000上游、前沿与对话', 'appendix_e.html', 'apxE'),
+    ('附录 D\u3000可证伪登记簿', 'appendix_d.html', 'apxD'),
+    ('附录 E\u3000工具与清单', 'appendix_e.html', 'apxE'),
+    ('附录 F\u3000否证线总表', 'appendix_f.html', 'apxF'),
 ]
 
 # 特性开关：默认全关；打开即改变版式，改前先量页数
