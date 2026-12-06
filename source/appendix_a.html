@@ -32,9 +32,9 @@
 
 <div class="define"><span class="bt">定理 A.1（子模性）A／甲</span>
 对任意随机变量 <span class="s">Z, X₁, X₂</span>：
-<div class="eq"><span class="body">I(Z; X₁, X₂) = I(Z; X₁) + I(Z; X₂ | X₁)</span></div>
+<div class="eq"><span class="body"><math display="block"><mi>I</mi><mo>(</mo><mi>Z</mi><mo>;</mo><msub><mi>X</mi><mn>1</mn></msub><mo>,</mo><msub><mi>X</mi><mn>2</mn></msub><mo>)</mo><mo>=</mo><mi>I</mi><mo>(</mo><mi>Z</mi><mo>;</mo><msub><mi>X</mi><mn>1</mn></msub><mo>)</mo><mo>+</mo><mi>I</mi><mo>(</mo><mi>Z</mi><mo>;</mo><msub><mi>X</mi><mn>2</mn></msub><mo>|</mo><msub><mi>X</mi><mn>1</mn></msub><mo>)</mo></math></span></div>
 由条件互信息非负，<span class="s">I(Z;X₂|X₁) ≥ 0</span>；又因条件不增加信息量，<span class="s">I(Z;X₂|X₁) ≤ I(Z;X₂)</span>。故
-<div class="eq"><span class="body">I(Z; X₁, X₂) ≤ I(Z; X₁) + I(Z; X₂)</span></div>
+<div class="eq"><span class="body"><math display="block"><mi>I</mi><mo>(</mo><mi>Z</mi><mo>;</mo><msub><mi>X</mi><mn>1</mn></msub><mo>,</mo><msub><mi>X</mi><mn>2</mn></msub><mo>)</mo><mo>≤</mo><mi>I</mi><mo>(</mo><mi>Z</mi><mo>;</mo><msub><mi>X</mi><mn>1</mn></msub><mo>)</mo><mo>+</mo><mi>I</mi><mo>(</mo><mi>Z</mi><mo>;</mo><msub><mi>X</mi><mn>2</mn></msub><mo>)</mo></math></span></div>
 即“能力不能线性相加”。</div>
 
 <p><b>对应三角：</b>若系统要保住 C（每个尺度有完备的信息论描述）与 T（尺度间因果链），则它在 A（多项能力线性叠加）上付账。第 4 章给出记忆系统的实例。</p>
@@ -43,7 +43,7 @@
 
 <div class="define"><span class="bt">定理 A.2（拉普拉斯谱方差）A／甲</span>
 对有限图 <span class="s">G</span>，取热核 <span class="s">ρ(t) = e<sup>−tL</sup>/Z(t)</span>，von Neumann 熵 <span class="s">S(t) = −tr(ρ log ρ)</span>。定义
-<div class="eq"><span class="body">κ_info(G) := −(1/2) S″(0⁺)</span></div>
+<div class="eq"><span class="body"><math display="block"><msub><mi>κ</mi><mtext>info</mtext></msub><mo>(</mo><mi>G</mi><mo>)</mo><mo>:=</mo><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>S</mi><mo>″</mo></msup><mo>(</mo><msup><mn>0</mn><mo>+</mo></msup><mo>)</mo></math></span></div>
 则 <span class="s">κ_info(G) = (1/2) Var(λ)</span>，其中 <span class="s">λ</span> 取遍拉普拉斯谱。</div>
 
 <p><b>缺口：</b>热核展开给出 <span class="s">κ = R/6</span>（<span class="s">R</span> 为标量曲率），离散侧则有精确恒等式 <span class="s">κ=½Var(λ)</span>；两者之间没有一条可代数消去的桥。作者在《区分的语言》中先后用轨形解释与等变指标解释试图消去差额，两次都失败于同一点（带不动点）；此后该差额被发现依赖构造族，<b>第一版写的 1/3 常数已撤回（O1）</b>。<b>缺口当前状态：开放问题 O4，问题已改写为“为什么没有代数桥”。</b>［缺口 B／乙］</p>
@@ -54,7 +54,7 @@
 
 <div class="define"><span class="bt">命题 A.2（时间错配）A／甲</span>
 设 <span class="s">T_min</span> 为动员适应能力所需最短时间，<span class="s">T_available</span> 为可用反应时间。定义
-<div class="eq"><span class="body">τ = T_min / T_available，　C_ctl = 1 / τ</span></div>
+<div class="eq"><span class="body"><math display="block"><mi>τ</mi><mo>=</mo><mfrac><msub><mi>T</mi><mtext>min</mtext></msub><msub><mi>T</mi><mtext>available</mtext></msub></mfrac><mo>,</mo><mspace width="1em"/><msub><mi>C</mi><mtext>ctl</mtext></msub><mo>=</mo><mfrac><mn>1</mn><mi>τ</mi></mfrac></math></span></div>
 当 <span class="s">τ ≤ 1</span>，存在适应窗口；当 <span class="s">τ &gt; 1</span>，适应窗口不足，系统必须依赖预先减小暴露或降级。<b>（“τ 增大时诊断置信区间发散”是经验诊断，等级 B／乙。）</b></div>
 
 <p><b>对应三角：</b>多尺度社会系统保住 A（干预可组合）与 T（长期追踪），让出 C（对单个情形的精确完备预测）。</p>
@@ -88,9 +88,9 @@
 
 <div class="define"><span class="bt">命题 A.2（记账不等式，重述）</span>
 设系统在预算 <span class="s">K</span> 下支出
-<div class="eq"><span class="body">cost(c,a,t) = κ_c·c + κ_a·a + κ_t·t + λ·ψ(c,a,t) ≤ K</span></div>
+<div class="eq"><span class="body"><math display="block"><mtext>cost</mtext><mo>(</mo><mi>c</mi><mo>,</mo><mi>a</mi><mo>,</mo><mi>t</mi><mo>)</mo><mo>=</mo><msub><mi>κ</mi><mi>c</mi></msub><mo>·</mo><mi>c</mi><mo>+</mo><msub><mi>κ</mi><mi>a</mi></msub><mo>·</mo><mi>a</mi><mo>+</mo><msub><mi>κ</mi><mi>t</mi></msub><mo>·</mo><mi>t</mi><mo>+</mo><mi>λ</mi><mo>·</mo><mi>ψ</mi><mo>(</mo><mi>c</mi><mo>,</mo><mi>a</mi><mo>,</mo><mi>t</mi><mo>)</mo><mo>≤</mo><mi>K</mi></math></span></div>
 其中 <span class="s">c,a,t ∈ [0,1]</span> 为三个坐标，<span class="s">κ_· &gt; 0</span> 为单位成本，<span class="s">λ ≥ 0</span>，<span class="s">ψ ≥ 0</span> 为交互惩罚。则
-<div class="eq"><span class="body">κ_c·c + κ_a·a + κ_t·t ≤ K − λ·ψ(c,a,t) ≤ K</span></div></div>
+<div class="eq"><span class="body"><math display="block"><msub><mi>κ</mi><mi>c</mi></msub><mo>·</mo><mi>c</mi><mo>+</mo><msub><mi>κ</mi><mi>a</mi></msub><mo>·</mo><mi>a</mi><mo>+</mo><msub><mi>κ</mi><mi>t</mi></msub><mo>·</mo><mi>t</mi><mo>≤</mo><mi>K</mi><mo>−</mo><mi>λ</mi><mo>·</mo><mi>ψ</mi><mo>(</mo><mi>c</mi><mo>,</mo><mi>a</mi><mo>,</mo><mi>t</mi><mo>)</mo><mo>≤</mo><mi>K</mi></math></span></div></div>
 
 <p><b>证明。</b>由预算约束直接移项得第一式；由 <span class="s">λ ≥ 0</span>、<span class="s">ψ ≥ 0</span> 得第二式。∎</p>
 
@@ -101,7 +101,7 @@
 
 <div class="define"><span class="bt">推论 A.2.2（归一到 K=2）</span>
 取 <span class="s">κ_c=κ_a=κ_t=1</span>、<span class="s">K=2</span>（预算恰好够满两个顶点），则
-<div class="eq"><span class="body">c + a + t ≤ 2 − λ·ψ &lt; 2　（当 ψ &gt; 0）</span></div>
+<div class="eq"><span class="body"><math display="block"><mi>c</mi><mo>+</mo><mi>a</mi><mo>+</mo><mi>t</mi><mo>≤</mo><mn>2</mn><mo>−</mo><mi>λ</mi><mo>·</mo><mi>ψ</mi><mo>&lt;</mo><mn>2</mn><mspace width="1em"/><mtext>（当</mtext><mi>ψ</mi><mo>&gt;</mo><mn>0</mn><mtext>）</mtext></math></span></div>
 这与第 1 版“坐标和恒为 2”的差别在于：<b>上界不是常数 2，而是 <span class="s">K − λψ</span>。</b>当 <span class="s">K</span> 更大时上界更高——模型 T 在 <span class="s">n=12, K=15</span> 下给出 2.16，正是因为其归一化预算大于 2（见 A.6）。</div>
 
 <div class="define"><span class="bt">三个交互惩罚来源（ψ 的分解）</span>
