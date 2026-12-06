@@ -30,9 +30,9 @@
 
 <h3 id="sec4-2">4.2　信息子模性：能力为什么不能相加</h3>
 
-<div class="define"><span class="bt">定理 5.1（子模性）［定理，A／甲］</span>
+<div class="define"><span class="bt">定理 4.1（子模性）［定理，A／甲］</span>
 对任意随机变量 <span class="s">Z, X₁, X₂</span>，
-<div class="eq"><span class="body"><math display="block"><mi>I</mi><mo>(</mo><mi>Z</mi><mo>;</mo><mi>X</mi><mi>₁</mi><mo>,</mo><mi>X</mi><mi>₂</mi><mo>)</mo><mo>≤</mo><mi>I</mi><mo>(</mo><mi>Z</mi><mo>;</mo><mi>X</mi><mi>₁</mi><mo>)</mo><mo>+</mo><mi>I</mi><mo>(</mo><mi>Z</mi><mo>;</mo><mi>X</mi><mi>₂</mi><mo>)</mo></math></span><span class="num">(5.1)</span></div>
+<div class="eq"><span class="body"><math display="block"><mi>I</mi><mo>(</mo><mi>Z</mi><mo>;</mo><mi>X</mi><mi>₁</mi><mo>,</mo><mi>X</mi><mi>₂</mi><mo>)</mo><mo>≤</mo><mi>I</mi><mo>(</mo><mi>Z</mi><mo>;</mo><mi>X</mi><mi>₁</mi><mo>)</mo><mo>+</mo><mi>I</mi><mo>(</mo><mi>Z</mi><mo>;</mo><mi>X</mi><mi>₂</mi><mo>)</mo></math></span><span class="num">(4.1)</span></div>
 证明：<span class="s">I(Z;X₁,X₂) = I(Z;X₁) + I(Z;X₂|X₁)</span>，而条件互信息非负，且 <span class="s">I(Z;X₂|X₁) ≤ I(Z;X₂)</span>（条件不增加信息量）。</div>
 
 <p>这条不等式的解释很直白：<b>两条信息中，第二条带来的增益不超过它单独出现时的增益。</b>如果第一条已经“告诉”了 <span class="s">Z</span> 一部分关于第二条的信息，那么第二条的边际收益就被吃掉了。这就是“能力不能线性相加”的精确形式。</p>
@@ -45,14 +45,14 @@
 <li><b>边界抑制：</b>当新的记忆侵入已有的编码空间，它吃掉的正是已有记忆的边际。旧记忆并不“损坏”，而是它的相对分辨率被挤低了。</li>
 </ul>
 
-<div class="warning"><span class="bt">警告 5.1　“扩大容量”不能解决子模性</span>
+<div class="warning"><span class="bt">警告 4.1　“扩大容量”不能解决子模性</span>
 一个常见的反应是：“那把容量做大不就行了？”子模性说的是<b>边际收益递减</b>，不是绝对不足。更大的通道减少的是绝对损失，但“不能线性相加”这个结构性质不变。除非资源无限——而无限资源恰恰意味着复杂度不受约束，三角命题的前提就消失了。</div>
 
 <h3 id="sec4-3">4.3　子模性何时真的导致可组合性的丧失</h3>
 
 <p>从子模性到“可组合性丧失”之间，有一个容易被跳过的逻辑步骤。子模性说的是<b>信息量的非线性</b>；而“多项能力不能相加”说的是<b>决策/描述规则的不可加</b>。前者不自动推出后者。本节把这一步补上：给出三个条件，当它们同时成立时，子模性才会真正转化为可组合性的丧失。</p>
 
-<div class="define"><span class="bt">命题 5.1（子模性 → 可组合性丧失的条件）</span>
+<div class="define"><span class="bt">命题 4.1（子模性 → 可组合性丧失的条件）</span>
 若系统同时满足：<br>
 <b>(S1) 共享编码：</b>两项能力使用同一批编码资源（同一通道、同一组突触、同一上下文窗口）；<br>
 <b>(S2) 最优性：</b>系统以最大化总收益分配资源（而非固定分配）；<br>
@@ -194,7 +194,7 @@
 
 <div class="note"><b>本章清单</b>
 <ul>
-<li><b>⊗ 可引用（A）：</b>定理 5.1（信息子模性）。</li>
+<li><b>⊗ 可引用（A）：</b>定理 4.1（信息子模性）。</li>
 <li><b>⊕ 有论证（B）：</b>容量级联的取舍诊断；压缩悖论。</li>
 <li><b>○ 启发（C）：</b>治疗路径悖论的三角解读。</li>
 <li><b>？ 未解决：</b>子模性折扣与相似度、负荷的定量关系。</li>
