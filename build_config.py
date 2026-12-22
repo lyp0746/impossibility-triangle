@@ -10,14 +10,14 @@ FRONT = [
     ('背景\u3000从三个复杂系统到 C-A-T', 'front_background.html', 'background'),
     ('十分钟读懂本书', 'front_quickstart.html', 'quickstart'),
     ('阅读合约\u3000本书向你承诺什么，又不承诺什么', 'front_theorymap.html', 'theorymap'),
-    ('读者指南\u3000按角色选择阅读路径', 'front_roadmap.html', 'roadmap'),
+    ('读者指南：按角色选择阅读路径', 'front_roadmap.html', 'roadmap'),
     ('术语、记号与断言分级速查', 'front_terms.html', 'terms'),
 ]
 
 BACK = [
     ('术语表', 'back_glossary.html', 'apxg'),
-    ('结语\u3000从寻求大一统到自觉管理权衡', 'back_epilogue.html', 'epilogue'),
-    ('本系列（九本书）', 'back_popular_guide.html', 'popguide'),
+    ('结语\u3000一份开放的邀请', 'back_epilogue.html', 'epilogue'),
+    ('本系列', 'back_popular_guide.html', 'popguide'),
     ('附录 A\u3000形式化与证明', 'appendix_a.html', 'apxA'),
     ('附录 D\u3000可证伪登记簿', 'appendix_d.html', 'apxD'),
     ('附录 E\u3000工具与清单', 'appendix_e.html', 'apxE'),
